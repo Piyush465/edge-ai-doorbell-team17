@@ -3,3 +3,5 @@ __pycache__/
 tests/host_features
 *.bin
 TEAMS.csv
+speech_pool.npz
+speech_pool.npz.gz

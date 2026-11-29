@@ -22,7 +22,7 @@ Start with [Hardware handover](docs/HARDWARE_HANDOFF.md). For a new assistant se
 
 `python run.py capture --port COM5 --seconds 3 --out results/smoke`
 
-Keep the instructor's unchanged speech_pool.npz beside team_audio.py. No team roster is published. The instructor template remains attributed in docs/ORIGINAL_ASSIGNMENT_README.md; its zip/live-demo rules are superseded by the submitted brief.
+Run `python setup_data.py` once after downloading the repository; it reconstructs and checks the unchanged instructor speech_pool.npz beside team_audio.py. No team roster is published. The instructor template remains attributed in docs/ORIGINAL_ASSIGNMENT_README.md; its zip/live-demo rules are superseded by the submitted brief.
 
 ## Evidence boundary
 Host C++ math has been compiled and checked against NumPy. Full Arduino compilation, actual timing, USB throughput, post-unplug CRC and board classifier accuracy are pending. results/offline/laptop_reference.npz is explicitly a laptop reference, not the submission's board dataset. Reports retain PENDING until hardware evidence is collected. Generated code must be understood and LLM assistance disclosed.

@@ -4,7 +4,7 @@ You own continuation through final submission. Piyush does not need to receive t
 
 ## 1. Install and verify
 
-Download/clone the repository. Keep the instructor's unchanged speech_pool.npz next to team_audio.py (included in handover archive if absent from GitHub). Python 3.10+, then `python -m pip install -r requirements.txt`. Run `python -m unittest discover -s tests -v` and `python offline.py` (the latter needs g++; skip only its compiled check on Windows if g++ unavailable, retain supplied results).
+Download/clone the repository. Keep the instructor's unchanged speech_pool.npz next to team_audio.py (included in handover archive if absent from GitHub). Run `python setup_data.py` to reconstruct and checksum the unchanged audio archive. Python 3.10+, then `python -m pip install -r requirements.txt`. Run `python -m unittest discover -s tests -v` and `python offline.py` (the latter needs g++; skip only its compiled check on Windows if g++ unavailable, retain supplied results).
 
 Arduino IDE: install esp32 by Espressif Systems 3.x and record the exact version. Open doorbell_board_starter/doorbell_board_starter.ino. Board ESP32S3 Dev Module; USB CDC On Boot Enabled; PSRAM OPI; Flash Size 16MB; CPU 240MHz; USB Mode Hardware CDC and JTAG. Keep partitions.csv beside the .ino: it supplies a 3 MiB app and approximately 12.94 MiB filesystem, no OTA. Select a compatible custom partition option if required by the installed core. Confirm the build actually uses this CSV and verify INFO, not menu labels alone. Flash mode is independent of PSRAM mode; do not set octal flash just because PSRAM is OPI. Upload using COM/UART. Close Serial Monitor before Python.
 
