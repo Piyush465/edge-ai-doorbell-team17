@@ -69,7 +69,7 @@ Budget20000us at20ms hop and10000us at10ms. Hypothesis optimized code meets budg
 Compare original slow baseline vs optimized on each port,10s atspeed1; run feature sweeps and MFCC alternative.
 
 ### Observations
-Host actual C++ vs NumPy all7199 frames: maximum0.000142572dB, mean0.000002611dB. ESP32 compile, before/after timing and actual tolerance PENDING.
+Host actual C++ vs NumPy all7199 frames: maximum0.000142572dB, mean0.000002611dB. ESP32 compile passed in GitHub Actions (core 3.3.2). Before/after board timing and actual tolerance PENDING.
 
 ### Analysis
 Host agreement supports mathematics, not target timing or memory performance.

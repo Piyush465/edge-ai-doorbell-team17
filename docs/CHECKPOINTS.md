@@ -25,3 +25,6 @@ Same-quantised comparison isolates implementation error. Original filtered float
 
 ## 6 — Handover and remaining evidence
 Start HARDWARE_HANDOFF.md, use MASTER_CONTINUITY_PROMPT.md. Every mission still needs its specified real board observations. Report templates are honest drafts, not fabricated completed submission. Fill actual team roles, failures and reflections. Run final demo only after experiments pass.
+
+## 7 — Clean-checkout verification
+GitHub Actions run https://github.com/Piyush465/edge-ai-doorbell-team17/actions/runs/46315188618 succeeded for host tests and full ESP32-S3 compilation with Espressif core 3.3.2. No physical runtime measurements are inferred. Audio reassembly matches original SHA256. Team 17 silence FFT peaks measured at 7001 Hz (48k input), alias999 Hz (8k unfiltered), matching abs(7001-8000)=999 Hz at 1 Hz FFT resolution.

@@ -21,7 +21,7 @@ Replace COM5 throughout with the actual native USB port; COM6 below means the br
 
 `python run.py capture --port COM5 --seconds 3 --out results/smoke`
 
-Read record.json. Require why=end, zero_loss=true, same_quantised_max_error <=0.05 for log-mel, no UART errors. If compilation fails, save the complete error and fix it; firmware has not been compiled with the ESP32 toolchain in the preparation environment. The host C++ math check is not an Arduino compilation check.
+Read record.json. Require why=end, zero_loss=true, same_quantised_max_error <=0.05 for log-mel, no UART errors. If compilation fails, save the complete error and fix it; firmware compiled successfully for ESP32-S3 using core 3.3.2 in GitHub Actions. This does not prove physical runtime behavior.
 
 ## 3. Required experiments (save every output)
 
@@ -51,3 +51,6 @@ SAVE needs space for both old and new recordings plus 8 KiB, intentionally retai
 ## 5. Complete and submit without returning to Piyush
 
 Fill mission records, memo, reflection and data_card.md from actual record.json files. Run `python make_report.py`. Review the generated PDF, ensure no PENDING statements remain for completed requirements and no invented results. Commit code, board dataset and evidence to the same GitHub repo; upload final PDF and 5-8 minute video to the submission form. Video must be Anyone with link can view; test incognito. Sign in using college Google account. Form: https://forms.gle/UTSCCgQUQ5FMHdqT6 . One response per team, editable until deadline Monday 30 November 2026. No zip submission and no live run. Keep unplug timestamp and key numbers ready.
+
+## Repository access for final submission
+The repository is public for instructor viewing. Public visibility does not grant push access. The hardware owner can fork it to their own GitHub account, push completed results there and submit that fork, or receive collaborator access from the owner. A fork avoids needing Piyush to take the work back. Update the final repository URL in the report/form if using a fork. Run `python plot_results.py` after captures to produce the summary CSV and available pipe plots.
