@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+tests/host_features
+*.bin
+TEAMS.csv
